@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+out/
+src/slukhavka_cabinet/data/db.json
+*.tmp
